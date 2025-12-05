@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoxShadow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <input type="color" class="box-color-input" value="#0d1fe6" oninput="generateShadow()">
+        <input type="color" class="shadow-color-input" value="#rrggbb" oninput="generateShadow()">
+        <div class="output-box"></div>
+        <div class="setting-box">
+            <div class="Horizontal">
+                <p>H-Range</p>
+                <input type="range" id="" value="0" oninput="generateShadow()">
+            </div>
+            <div class="Vertical">
+                <p>V-Range</p>
+                <input type="range" id="" value="0" oninput="generateShadow()">
+            </div>
+            <div class="Blur">
+                <p>Blur-Range</p>
+                <input type="range" id="" value="0" oninput="generateShadow()">
+            </div>
+            <div class="Spread">
+                <p>Spread-Range</p>
+                <input type="range" id="" value="0" oninput="generateShadow()">
+            </div>
+        </div>
+        <div class="code-box">
+                <p>Box-Shadow : 0px 0px 0px 0px #000000</p>
+        </div> 
+    </div>
+    
+
+
+    <script src="app.js"></script>
+</body>
+</html>
